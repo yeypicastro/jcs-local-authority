@@ -32,3 +32,12 @@ Chimuelo chose option B.
 - `portfolio.html` remains as a compatibility mirror that redirects to `index.html`.
 
 Reason: the personal/studio brand should own the front door. Local Authority becomes a specialized offer page, not the whole identity.
+
+## Public GitHub Pages deployment - 2026-06-13
+
+Live preview:
+
+- Studio homepage: https://yeypicastro.github.io/jcs-local-authority/
+- Local Authority offer page: https://yeypicastro.github.io/jcs-local-authority/local-authority.html
+
+GitHub Pages is serving `main` from `/` with HTTPS enforced.
