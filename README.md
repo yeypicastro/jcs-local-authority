@@ -22,3 +22,13 @@ Added a separate Art Boss driven portfolio prototype route without replacing the
 Design read: JP Castro / Juan Castro Studio portfolio for clients and collaborators, using dark cinematic identity, symbolic geometry, controlled signal gradients, specimen proof, and Art Boss anti-slop logic.
 
 Boundary: this preserves the existing local-authority page and does not touch PPF/TWT systems.
+
+## Homepage IA switch - 2026-06-13
+
+Chimuelo chose option B.
+
+- `index.html` is now the JP Castro Studio portfolio signal homepage.
+- `local-authority.html` preserves the automotive Local Authority page.
+- `portfolio.html` remains as a compatibility mirror that redirects to `index.html`.
+
+Reason: the personal/studio brand should own the front door. Local Authority becomes a specialized offer page, not the whole identity.
