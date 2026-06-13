@@ -9,3 +9,16 @@ audit-led entry; no guarantee v1).
 - Visual proof slots are honest placeholders awaiting Chimuelo's TWT/PPF assets.
 - Preview locally through ChimuelOS: http://127.0.0.1:4177/preview/local-authority
 - Deploy path (closed decision): Vercel. Deployment requires Chimuelo's explicit go.
+
+## Portfolio signal route - 2026-06-13
+
+Added a separate Art Boss driven portfolio prototype route without replacing the current Local Authority homepage.
+
+- Local Authority page: `index.html`
+- Portfolio signal page: `portfolio.html`
+- Styles: `portfolio.css`
+- Motion/reveal JS: `portfolio.js`
+
+Design read: JP Castro / Juan Castro Studio portfolio for clients and collaborators, using dark cinematic identity, symbolic geometry, controlled signal gradients, specimen proof, and Art Boss anti-slop logic.
+
+Boundary: this preserves the existing local-authority page and does not touch PPF/TWT systems.
